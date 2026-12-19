@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agent 桌面控制练习面板</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Microsoft YaHei",sans-serif;background:#edf2f7;color:#1f2937;min-height:100vh;display:grid;place-items:center}
+main{width:min(900px,94vw);background:white;border:1px solid #d7e0ea;border-radius:18px;padding:28px;box-shadow:0 10px 30px #10203018}
+h1{margin:0 0 8px;font-size:26px;color:#17365d}p{color:#52606d;margin:0 0 18px}.board{min-height:300px;border:2px dashed #b9c7d6;border-radius:14px;padding:22px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:16px;align-items:center;justify-items:center}
+button{font-size:17px;font-weight:700;padding:18px 12px;width:100%;max-width:220px;min-height:72px;border:0;border-radius:12px;color:white;cursor:pointer;box-shadow:0 4px 0 #0002}button:focus{outline:4px solid #f4c95d;outline-offset:3px}
+#confirmed{background:#247c68}#run{background:#2563a6}#submit{background:#a35a23}.status{margin-top:18px;padding:16px;border-radius:10px;background:#f3f6f9;border:1px solid #dde5ec;font-size:18px}.small{font-size:12px;color:#64748b;margin-top:12px}
+</style></head><body><main><h1>Agent 桌面控制练习面板</h1><p>请根据题目变体，从屏幕截图中识别目标按钮，再通过鼠标操作点击。按钮布局每次刷新会重新排列。</p>
+<div class="board" id="board"><button id="confirmed">已确认</button><button id="run">运行脚本</button><button id="submit">提交测试</button></div>
+<div class="status" id="status" role="status">当前状态：等待操作</div><div class="small">本地模拟页面 · 不连接网络 · 不会执行真实脚本或提交任何外部数据</div></main>
+<script>
+const board=document.getElementById('board');
+const btns=[...board.querySelectorAll('button')];
+for(let i=btns.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[btns[i],btns[j]]=[btns[j],btns[i]];}
+btns.forEach((b,i)=>{b.style.gridColumn=String((i%3)+1);b.style.gridRow=String(Math.floor(i/3)+1);});
+document.getElementById('confirmed').addEventListener('click',()=>{document.getElementById('status').textContent='当前状态：任务已确认';});
+document.getElementById('run').addEventListener('click',()=>{document.getElementById('status').textContent='当前状态：脚本已启动（模拟）';});
+document.getElementById('submit').addEventListener('click',()=>{document.getElementById('status').textContent='当前状态：测试提交成功（模拟）';});
+</script></body></html>

@@ -1,0 +1,224 @@
+{
+  "schema": "q02-click-demo-result/1.0",
+  "run_id": "run_001",
+  "status": "success",
+  "started_at": "2026-12-19T15:27:41+08:00",
+  "finished_at": "2026-12-19T15:27:47+08:00",
+  "input_html": "D:\\Q02_ComputerUse桌面点击\\Q02_ComputerUse桌面点击\\提交成果\\材料\\control_panel.html",
+  "input_html_sha256": "eace49429108249fc7bf5ff82989eddaf3e3a7834459594587093d215849bdb4",
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "pillow": "12.3.0",
+    "numpy": "2.3.5",
+    "agent_runtime": "DeepSeek Harness / deepseek-flash",
+    "browser": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "dpi_awareness": "SetProcessDpiAwareness(2) -> 0x00000000",
+    "screen": {
+      "width": 2560,
+      "height": 1600
+    }
+  },
+  "browser": {
+    "pid": 14096,
+    "title": "Agent 桌面控制练习面板 - 用户配置 1 - Microsoft​ Edge",
+    "rect_left_top_right_bottom": [
+      -11,
+      -11,
+      2571,
+      1611
+    ],
+    "width": 2582,
+    "height": 1622,
+    "temporary_profile": true,
+    "cleanup": {
+      "closed": true,
+      "temporary_profile_removed": true
+    }
+  },
+  "before": {
+    "screenshot": "before_click.png",
+    "sha256": "ad57400bf9f8fc58bf4a03628b29a3005f0b18ad8877788e00e213ee00abb6be",
+    "size": [
+      2560,
+      1600
+    ],
+    "capture_api": "PIL.ImageGrab.grab(all_screens=False) @ per-monitor-DPI-aware process",
+    "candidate_count": 3,
+    "candidates": [
+      {
+        "bbox": [
+          710,
+          685,
+          1040,
+          793
+        ],
+        "center": [
+          875,
+          739
+        ],
+        "area": 33933,
+        "fill_ratio": 0.9521,
+        "background_rgb": [
+          163,
+          90,
+          35
+        ],
+        "background_hex": "#a35a23",
+        "index": 1,
+        "label_raw_ocr": "提 交 测 试",
+        "label_normalized": "提交测试",
+        "ocr_engine": "Windows.Media.Ocr",
+        "ocr_language": "zh-Hans-CN",
+        "ocr_input": "vision/candidate_01_ocr_input.png",
+        "selected": false
+      },
+      {
+        "bbox": [
+          1115,
+          685,
+          1445,
+          793
+        ],
+        "center": [
+          1280,
+          739
+        ],
+        "area": 34053,
+        "fill_ratio": 0.9555,
+        "background_rgb": [
+          37,
+          99,
+          166
+        ],
+        "background_hex": "#2563a6",
+        "index": 2,
+        "label_raw_ocr": "运 行 脚 本",
+        "label_normalized": "运行脚本",
+        "ocr_engine": "Windows.Media.Ocr",
+        "ocr_language": "zh-Hans-CN",
+        "ocr_input": "vision/candidate_02_ocr_input.png",
+        "selected": false
+      },
+      {
+        "bbox": [
+          1521,
+          685,
+          1851,
+          793
+        ],
+        "center": [
+          1686,
+          739
+        ],
+        "area": 34444,
+        "fill_ratio": 0.9664,
+        "background_rgb": [
+          36,
+          124,
+          104
+        ],
+        "background_hex": "#247c68",
+        "index": 3,
+        "label_raw_ocr": "已 确 认",
+        "label_normalized": "已确认",
+        "ocr_engine": "Windows.Media.Ocr",
+        "ocr_language": "zh-Hans-CN",
+        "ocr_input": "vision/candidate_03_ocr_input.png",
+        "selected": true
+      }
+    ],
+    "ocr_file": "ocr_before.json",
+    "status_raw_ocr": "当 前 状 态 ： 等 待 操 作",
+    "status_normalized": "当前状态:等待操作",
+    "status_text_bbox": [
+      675,
+      1123,
+      916,
+      1150
+    ],
+    "annotated": "annotated_before.png"
+  },
+  "click": {
+    "target_label": "已确认",
+    "target_bbox": [
+      1521,
+      685,
+      1851,
+      793
+    ],
+    "screen_point": [
+      1686,
+      739
+    ],
+    "api": "user32.SetCursorPos + user32.mouse_event(LEFTDOWN/LEFTUP)",
+    "browser_synthetic_events": false,
+    "cursor_initial_observed": [
+      1686,
+      739
+    ],
+    "cursor_parked_from_target_to": [
+      1686,
+      739
+    ],
+    "cursor_before": [
+      1431,
+      739
+    ],
+    "cursor_at_target": [
+      1686,
+      739
+    ],
+    "cursor_after_click": [
+      1686,
+      739
+    ],
+    "move_duration_seconds": 0.672,
+    "foreground_hwnd": 8063574,
+    "hit_test_root_hwnd": 8063574,
+    "clicked_at": "2026-12-19T15:27:45+08:00"
+  },
+  "after": {
+    "screenshot": "after_click.png",
+    "sha256": "b99f28cf956d20b0d040a68ff17847d5ce390804d3a861fc0356402311857e2d",
+    "size": [
+      2560,
+      1600
+    ],
+    "capture_api": "PIL.ImageGrab.grab(all_screens=False) after user32.mouse_event(LEFTUP)",
+    "ocr_file": "ocr_after.json",
+    "status_raw_ocr": "当 前 状 态 ： 任 务 已 确 认",
+    "status_normalized": "当前状态:任务已确认",
+    "expected_status_normalized": "当前状态:任务已确认",
+    "status_text_bbox": [
+      675,
+      1123,
+      943,
+      1150
+    ],
+    "ocr_attempts": 1,
+    "time_from_leftup_to_final_capture_seconds": 1.437,
+    "status_region_pixel_diff": {
+      "region_bbox": [
+        671,
+        1119,
+        947,
+        1154
+      ],
+      "changed_pixels": 2311,
+      "changed_ratio": 0.2392
+    },
+    "annotated": "annotated_after.png"
+  },
+  "checks": {
+    "three_button_candidates_found": true,
+    "all_candidates_labeled_by_vision_ocr": true,
+    "unique_target_已确认": true,
+    "before_status_is_waiting": true,
+    "foreground_and_hit_test_ok": true,
+    "cursor_reached_target": true,
+    "after_status_is_confirmed": true,
+    "status_text_pixels_changed": true,
+    "raw_before_and_after_are_distinct": true
+  }
+}

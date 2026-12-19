@@ -1,0 +1,40 @@
+{
+    "engine":  "Windows.Media.Ocr",
+    "language":  "zh-Hans-CN",
+    "text":  "运 行 脚 本",
+    "lines":  [
+                  {
+                      "text":  "运 行 脚 本",
+                      "words":  [
+                                    {
+                                        "text":  "运",
+                                        "x":  376,
+                                        "y":  168,
+                                        "width":  76,
+                                        "height":  74
+                                    },
+                                    {
+                                        "text":  "行",
+                                        "x":  453,
+                                        "y":  164,
+                                        "width":  73,
+                                        "height":  76
+                                    },
+                                    {
+                                        "text":  "脚",
+                                        "x":  530,
+                                        "y":  161,
+                                        "width":  72,
+                                        "height":  74
+                                    },
+                                    {
+                                        "text":  "本",
+                                        "x":  607,
+                                        "y":  159,
+                                        "width":  73,
+                                        "height":  75
+                                    }
+                                ]
+                  }
+              ]
+}

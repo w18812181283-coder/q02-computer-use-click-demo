@@ -1,0 +1,40 @@
+{
+    "engine":  "Windows.Media.Ocr",
+    "language":  "zh-Hans-CN",
+    "text":  "提 交 测 试",
+    "lines":  [
+                  {
+                      "text":  "提 交 测 试",
+                      "words":  [
+                                    {
+                                        "text":  "提",
+                                        "x":  375,
+                                        "y":  162,
+                                        "width":  75,
+                                        "height":  74
+                                    },
+                                    {
+                                        "text":  "交",
+                                        "x":  454,
+                                        "y":  162,
+                                        "width":  70,
+                                        "height":  75
+                                    },
+                                    {
+                                        "text":  "测",
+                                        "x":  529,
+                                        "y":  163,
+                                        "width":  72,
+                                        "height":  74
+                                    },
+                                    {
+                                        "text":  "试",
+                                        "x":  607,
+                                        "y":  163,
+                                        "width":  73,
+                                        "height":  74
+                                    }
+                                ]
+                  }
+              ]
+}

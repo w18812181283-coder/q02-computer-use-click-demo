@@ -1,0 +1,33 @@
+{
+    "engine":  "Windows.Media.Ocr",
+    "language":  "zh-Hans-CN",
+    "text":  "已 确 认",
+    "lines":  [
+                  {
+                      "text":  "已 确 认",
+                      "words":  [
+                                    {
+                                        "text":  "已",
+                                        "x":  416,
+                                        "y":  167,
+                                        "width":  69,
+                                        "height":  68
+                                    },
+                                    {
+                                        "text":  "确",
+                                        "x":  489,
+                                        "y":  163,
+                                        "width":  71,
+                                        "height":  74
+                                    },
+                                    {
+                                        "text":  "认",
+                                        "x":  566,
+                                        "y":  162,
+                                        "width":  74,
+                                        "height":  75
+                                    }
+                                ]
+                  }
+              ]
+}
